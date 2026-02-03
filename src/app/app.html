@@ -1,0 +1,6 @@
+@if (tokenService.isLoggedIn()) {
+  <app-side-nav></app-side-nav>
+} @else {
+  <router-outlet></router-outlet>
+}
+

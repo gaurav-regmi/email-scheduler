@@ -1,0 +1,40 @@
+<div class="d-flex vh-100">
+
+  <!-- SIDENAV -->
+  <nav class="sidebar bg-dark text-white p-3" >
+    <h5 class="text-center mb-4">Email Scheduler</h5>
+
+    <ul class="nav nav-pills flex-column gap-2">
+      <li class="nav-item">
+        <a class="nav-link text-white" [routerLink]="['users']" [routerLinkActive]="'active'">
+          Users
+        </a>
+        <a class="nav-link text-white" (click)="tokenService.logout()">
+          Logout
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <div class="flex-grow-1">
+    <!-- Top Navbar -->
+    <nav class="navbar navbar-light bg-light px-3">
+      <div class="d-flex align-items-center">
+        <button
+          class="btn btn-outline-secondary me-3"
+          (click)="toggleSidebar()"
+        >
+          ☰
+        </button>
+        <span class="navbar-brand mb-0 h6">Dashboard</span>
+      </div>
+    </nav>
+
+    <main class="p-4">
+      <router-outlet></router-outlet>
+    </main>
+
+  </div>
+
+</div>
